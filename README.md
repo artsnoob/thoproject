@@ -62,12 +62,6 @@ A local web application for calculating project hours across phases, products, a
    streamlit run app.py
    ```
 
-3. **Access via Tailscale**: Use your server's Tailscale IP address:
-   ```
-   http://[your-tailscale-ip]:8501
-   ```
-   
-   Find your Tailscale IP with: `tailscale ip`
 
 ## Usage
 
