@@ -1,0 +1,9 @@
+[server]
+# Allow connections from any IP address (including Tailscale)
+headless = true
+port = 8501
+address = "0.0.0.0"
+
+[browser]
+# Disable automatic browser opening since we're accessing remotely
+gatherUsageStats = false
